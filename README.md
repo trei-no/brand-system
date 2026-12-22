@@ -42,7 +42,7 @@ SVG, PNG (1400 px wide) and PDF.
 | `trei-no-app-icon` | Flat green icon, as published in the stores today. SVG and PNG (1024 px). |
 | `trei-no-icon-glass-green` | Green glass, the icon of the new app. **Default.** PNG 1024 px. |
 | `trei-no-icon-glass-onyx` | Onyx glass, white letters, green dot. **Reward**, PNG 1024 px. |
-| `trei-no-icon-glass-onyx-white` | Onyx glass, all white. **Reward**, PNG 1024 px. |
+| `trei-no-icon-glass-onyx-white` | Onyx glass, all white. One-color variation, not part of the reward. PNG 1024 px. |
 | `favicon.ico` | The flat icon, 16 to 64 px. |
 
 Green is the brand: it is the store icon, flat today and in glass in the new app. Onyx is the reward: the user unlocks it in the app as an achievement and switches the icon on their own phone.
