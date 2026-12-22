@@ -96,3 +96,4 @@ The whole kit in one file: [trei-no-brand-kit.zip](https://github.com/trei-no/br
 - Toletus: https://toletus.github.io/brand-system/
 - FácilFit: https://facilfit.github.io/brand-system/
 - Ediz: https://edizeducation.github.io/brand-system/
+- Pague.lá: https://paguela.github.io/brand-system/
