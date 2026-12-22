@@ -40,10 +40,12 @@ SVG, PNG (1400 px wide) and PDF.
 | File | Use |
 |---|---|
 | `trei-no-app-icon` | Flat green icon, as published in the stores today. SVG and PNG (1024 px). |
-| `trei-no-icon-glass-green` | Green glass. **Proposal**, PNG 1024 px. |
-| `trei-no-icon-glass-onyx` | Onyx glass, white letters, green dot. **Proposal**, PNG 1024 px. |
-| `trei-no-icon-glass-onyx-white` | Onyx glass, all white. **Proposal**, PNG 1024 px. |
+| `trei-no-icon-glass-green` | Green glass, the icon of the new app. **Default.** PNG 1024 px. |
+| `trei-no-icon-glass-onyx` | Onyx glass, white letters, green dot. **Reward**, PNG 1024 px. |
+| `trei-no-icon-glass-onyx-white` | Onyx glass, all white. **Reward**, PNG 1024 px. |
 | `favicon.ico` | The flat icon, 16 to 64 px. |
+
+Green is the brand: it is the store icon, flat today and in glass in the new app. Onyx is the reward: the user unlocks it in the app as an achievement and switches the icon on their own phone.
 
 ## Where the drawing comes from
 
@@ -51,7 +53,7 @@ The letters are the brand's own drawing, shipped as artwork: the horizontal and 
 
 Three things in this kit are not settled official files:
 
-- The glass icons are renders from the icon study for the new app. They are a proposal under evaluation, not what the stores show today.
+- The glass icons are renders from the icon study for the new app. The stores still show the flat green icon, and the onyx reward is not in the app yet.
 - The flat icon SVG was rebuilt for this kit from the stacked wordmark on the green gradient (`#8CF29B` to `#4CE364`), matching the published icon. It is not the store's original file.
 - The `mono-white` versions were added for this kit.
 
